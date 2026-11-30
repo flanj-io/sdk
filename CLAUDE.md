@@ -23,7 +23,7 @@ Redaction happens here, at the call site, **before** anything is attached or exp
 
 ## Stack & commands
 
-- TypeScript, Yarn 4. OTel-JS `@opentelemetry/api ^1.9`, SDK+instrumentation `^0.221`.
+- TypeScript, Yarn 4. OTel-JS `@opentelemetry/api ^1.10`, SDK+instrumentation `^0.300` (`sdk-logs ^3`).
 - **Node `^20.16.0 || >=22.3.0`** — the published `engines`, and a real floor, not a preference: the
   capture path patches core `http` through `process.getBuiltinModule`, which exists only from Node
   20.16.0 and 22.3.0 (so NOT 18.x, 20.6–20.15, any 21.x, or 22.0–22.2). `start()` refuses to run
