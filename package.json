@@ -63,12 +63,12 @@
     "@flanj/redaction-patterns": "workspace:^",
     "@opentelemetry/api": "^1.10.0",
     "@opentelemetry/api-logs": "^0.223.0",
-    "@opentelemetry/exporter-logs-otlp-http": "^0.300.0",
-    "@opentelemetry/instrumentation": "^0.300.0",
-    "@opentelemetry/instrumentation-http": "^0.300.0",
+    "@opentelemetry/exporter-logs-otlp-http": "^0.301.2",
+    "@opentelemetry/instrumentation": "^0.301.2",
+    "@opentelemetry/instrumentation-http": "^0.301.2",
     "@opentelemetry/resources": "^3.0.0",
     "@opentelemetry/sdk-logs": "^3.0.0",
-    "@opentelemetry/sdk-node": "^0.300.0"
+    "@opentelemetry/sdk-node": "^0.301.2"
   },
   "devDependencies": {
     "@opentelemetry/context-async-hooks": "^3.0.0",
