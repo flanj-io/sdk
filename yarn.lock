@@ -113,7 +113,7 @@ __metadata:
     "@opentelemetry/exporter-logs-otlp-http": "npm:^0.300.0"
     "@opentelemetry/instrumentation": "npm:^0.300.0"
     "@opentelemetry/instrumentation-http": "npm:^0.300.0"
-    "@opentelemetry/instrumentation-undici": "npm:0.34.0"
+    "@opentelemetry/instrumentation-undici": "npm:0.36.1"
     "@opentelemetry/resources": "npm:^3.0.0"
     "@opentelemetry/sdk-logs": "npm:^3.0.0"
     "@opentelemetry/sdk-node": "npm:^0.300.0"
@@ -124,7 +124,7 @@ __metadata:
     "@typescript-eslint/parser": "npm:^8.72.0"
     eslint: "npm:^10.13.0"
     typescript: "npm:^5.7.0"
-    undici: "npm:8.12.3"
+    undici: "npm:8.14.1"
     vite: "npm:^8.4.0"
     vitest: "npm:^5.1.2"
   peerDependencies:
@@ -269,6 +269,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@opentelemetry/api-config@npm:0.302.0":
+  version: 0.302.0
+  resolution: "@opentelemetry/api-config@npm:0.302.0"
+  checksum: 10c0/b4eb14e525f5d0e216de6b3a71d7db28e311d1b583f649e388df21a1a0f83e4a64ac5795d44b801efddf4c6ae5cfbde61c11996cb89f0043c243845bd5b72959
+  languageName: node
+  linkType: hard
+
 "@opentelemetry/api-logs@npm:^0.223.0":
   version: 0.223.2
   resolution: "@opentelemetry/api-logs@npm:0.223.2"
@@ -316,11 +323,11 @@ __metadata:
   linkType: hard
 
 "@opentelemetry/context-async-hooks@npm:^3.0.0":
-  version: 3.1.1
-  resolution: "@opentelemetry/context-async-hooks@npm:3.1.1"
+  version: 3.1.2
+  resolution: "@opentelemetry/context-async-hooks@npm:3.1.2"
   peerDependencies:
     "@opentelemetry/api": ">=1.0.0 <1.11.0"
-  checksum: 10c0/70d26beee812852b6edc51282fe8053ca7190157987ccf0487020f53984ecc33ddda2561ae21d9ed02a966316f7c7c98d9fa901de65cc138abd89d9177fdf16f
+  checksum: 10c0/872e507ce7a1ea7290f0702d7345ff02c9e3c2352d4aef74fd39d8cbc60312394fc46205fa6043ddda930503a6dc3155de7626417ac8b9eda88d19abc24fe550
   languageName: node
   linkType: hard
 
@@ -518,16 +525,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@opentelemetry/instrumentation-undici@npm:0.34.0":
-  version: 0.34.0
-  resolution: "@opentelemetry/instrumentation-undici@npm:0.34.0"
+"@opentelemetry/instrumentation-undici@npm:0.36.1":
+  version: 0.36.1
+  resolution: "@opentelemetry/instrumentation-undici@npm:0.36.1"
   dependencies:
     "@opentelemetry/core": "npm:^3.0.0"
-    "@opentelemetry/instrumentation": "npm:^0.300.0"
+    "@opentelemetry/instrumentation": "npm:^0.302.0"
     "@opentelemetry/semantic-conventions": "npm:^1.24.0"
   peerDependencies:
-    "@opentelemetry/api": ^1.7.0
-  checksum: 10c0/d9db49646406d295fb6807bcd506da5d174931f21bf35e0273a463e15ad7935195db523f3430ef8c5322f583e7e98eb68d555937834f21e7f7bafc89a36621f1
+    "@opentelemetry/api": ^1.10.0
+  checksum: 10c0/d8e23d0ef7aed75c103c51e69a5408ef3770956ccb76ec50b580d794708181a0827751f5fb2e83f9f58b149abebe027db3b2dce897c8f6d80c21ed26d7839883
   languageName: node
   linkType: hard
 
@@ -540,6 +547,19 @@ __metadata:
   peerDependencies:
     "@opentelemetry/api": ">=1.10.0 <1.11.0"
   checksum: 10c0/cb87fdcad8fc095a03f4a1f7ce6cfce1e4bb3d138d527c37925d6687d459ed4e4fd0d04a4d8437c7a491dda557315ce04b4d2badae2222a64d7cb673e22abb9a
+  languageName: node
+  linkType: hard
+
+"@opentelemetry/instrumentation@npm:^0.302.0":
+  version: 0.302.0
+  resolution: "@opentelemetry/instrumentation@npm:0.302.0"
+  dependencies:
+    "@opentelemetry/api-config": "npm:0.302.0"
+    import-in-the-middle: "npm:^3.0.0"
+    require-in-the-middle: "npm:^8.0.0"
+  peerDependencies:
+    "@opentelemetry/api": ">=1.10.0 <1.11.0"
+  checksum: 10c0/a025a2b150d4b53bf43c5bd4bd1e7c293487f823170707961f9fe7c8283bc5dafd9cbc05d0a884eb61b48319fc45919a4400861c76c058927effcadd153c35c4
   languageName: node
   linkType: hard
 
@@ -1003,9 +1023,9 @@ __metadata:
   linkType: hard
 
 "@types/validator@npm:^13.15.2":
-  version: 13.15.10
-  resolution: "@types/validator@npm:13.15.10"
-  checksum: 10c0/3e2e65fcd37dd6961ca3fd0535293d0c42f5911dc3ca44b96f458835e6db2392b678ccbb0c9815d8c0a14e653439e6c62c7b8758a6cd1d6e390551c9e56618ac
+  version: 13.15.11
+  resolution: "@types/validator@npm:13.15.11"
+  checksum: 10c0/1f97a03a102a06bdf82ab46711334c393e6e09653ff52dedca07d63e8af1d4db6e93ea0cba7fcac82a8998a4c112587628a05588b59697aef5f717a6f3bab1d5
   languageName: node
   linkType: hard
 
@@ -2085,7 +2105,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.33":
+"postcss@npm:^8.5.34":
   version: 8.5.34
   resolution: "postcss@npm:8.5.34"
   dependencies:
@@ -2162,7 +2182,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rolldown@npm:~1.3.2":
+"rolldown@npm:~1.3.4":
   version: 1.3.4
   resolution: "rolldown@npm:1.3.4"
   dependencies:
@@ -2373,10 +2393,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici@npm:8.12.3":
-  version: 8.12.3
-  resolution: "undici@npm:8.12.3"
-  checksum: 10c0/714919e62b4160eea195fb35c7f5c4907235741e47bfde8a014ac58f6d24df13434e23400d7f48e2c455fd2b259d27f07fce514f04a5b4e99936ba62cbc4bb71
+"undici@npm:8.14.1":
+  version: 8.14.1
+  resolution: "undici@npm:8.14.1"
+  checksum: 10c0/ce604ad22d8387b49a97d4e264f7ced1ec8468129baed6da7a9787ee5c90738726d6f14cfc70b983e23c4911df9c6b2f5b4a321ee85520598c0f755e01692d76
   languageName: node
   linkType: hard
 
@@ -2404,15 +2424,15 @@ __metadata:
   linkType: hard
 
 "vite@npm:^8.4.0":
-  version: 8.4.0
-  resolution: "vite@npm:8.4.0"
+  version: 8.4.1
+  resolution: "vite@npm:8.4.1"
   dependencies:
     fsevents: "npm:~2.3.3"
     lightningcss: "npm:^1.33.0"
     napi-windows-process-start-time: "npm:^0.1.0"
     picomatch: "npm:^4.0.7"
-    postcss: "npm:^8.5.33"
-    rolldown: "npm:~1.3.2"
+    postcss: "npm:^8.5.34"
+    rolldown: "npm:~1.3.4"
     tinyglobby: "npm:^0.2.17"
   peerDependencies:
     "@types/node": ^20.19.0 || >=22.12.0
@@ -2459,7 +2479,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 10c0/83ecc5487e05d47b6aec83d5edd59e11ff476ec185a7c1093c4a1f690c4c2d82a90d0800e9c09af192430ed7b2eed9812daa4923f7210eca1eaf3b24803eb0af
+  checksum: 10c0/f145f5b14fd70e10e6b748394c399b3768de13a04cdc0a14ad570a083c3a0969156530382118a2bfc6f8b0130ca17512e54471c5b10f49f3a7c62db23519c7b1
   languageName: node
   linkType: hard
 
